@@ -47,3 +47,4 @@ The project uses the Maven Market retail dataset for analysis. Raw dataset files
 **Aman Shrivas**
 
 Aspiring Data Analyst | Power BI | SQL | Excel | Python | Tableau
+[GitHub Profile] https://github.com/AmanShrivas82
