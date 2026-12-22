@@ -43,8 +43,11 @@ Compares store performance based on revenue, profit, store size, region, and sto
 ## Dataset
 The project uses the Maven Market retail dataset for analysis. Raw dataset files are not included in this repository.
 
+Project Link   https://github.com/AmanShrivas82/Maven-Market-PowerBI-Analytics/blob/main/Maven_Market_PowerBi_Project.pbix
+
 ## Author
 **Aman Shrivas**
 
 Aspiring Data Analyst | Power BI | SQL | Excel | Python | Tableau
+
 [GitHub Profile] https://github.com/AmanShrivas82
